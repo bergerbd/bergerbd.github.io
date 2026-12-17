@@ -9,7 +9,10 @@ classes: wide
 
 An overview of my research outputs, categorized into four research clusters: **Software & Hardware Security**, **Model-Driven Optimization & DSLs**, **Program Analysis & Comprehension**, and **Miscellaneous**.
 
-[![Publications and Research Topics](/assets/images/subway.png){: .full}](/assets/images/subway.png)
+<object type="image/svg+xml" data="/assets/images/subway.svg" style="width:100%" aria-label="Publications and Research Topics">
+  <img src="/assets/images/subway.svg" alt="Publications and Research Topics" class="full">
+</object>
+<small>Hover over a station to see the paper, click it to open the paper. [Open the map full-size](/assets/images/subway.svg).</small>
 
 ## 1. Automated Software & Hardware Security
 *Focus: Threat modeling, static application security testing (SAST), access control verification, and
