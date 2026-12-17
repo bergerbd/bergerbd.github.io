@@ -9,7 +9,7 @@ classes: wide
 
 An overview of my research outputs, categorized into four research clusters: **Software & Hardware Security**, **Model-Driven Optimization & DSLs**, **Program Analysis & Comprehension**, and **Miscellaneous**.
 
-<object type="image/svg+xml" data="/assets/images/subway.svg" style="width:100%" aria-label="Publications and Research Topics">
+<object class="fitvidsignore" type="image/svg+xml" data="/assets/images/subway.svg" style="width:100%; aspect-ratio:2680/1235" aria-label="Publications and Research Topics">
   <img src="/assets/images/subway.svg" alt="Publications and Research Topics" class="full">
 </object>
 <small>Hover over a station to see the paper, click it to open the paper. [Open the map full-size](/assets/images/subway.svg).</small>
